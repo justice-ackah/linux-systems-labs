@@ -6,9 +6,7 @@ Hands-on Ubuntu Linux administration labs and video walkthroughs covering file p
 
 ## Completed labs
 
-| # | Lab | Topics | Evidence |
-|---|---|---|---|
-| 01 | [File Permissions & Access Control](01-file-permissions/) | symbolic + octal modes, `chmod`, `ls -l`, CLI + GUI reconciliation | [Video demo](https://rumble.com/v7kst1s-linux-file-permissions-management-and-access-control-cli-and-gui.html) · screenshots |
+| 01 | [File Permissions & Access Control](01-file-permissions/) | symbolic + octal modes, `chmod`, `ls -l`, CLI + GUI reconciliation | [Video demo](https://rumble.com/v7kst1s-linux-file-permissions-management-and-access-control-cli-and-gui.html) · [screenshots](01-file-permissions/screenshots/) |
 
 ## Planned labs
 
