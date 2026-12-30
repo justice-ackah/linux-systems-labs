@@ -1,4 +1,4 @@
-# 01 — Linux File Permissions & Access Control (CLI + GUI)
+# 01 - Linux File Permissions & Access Control (CLI + GUI)
 
 **Video demo:** [Watch on Rumble](https://rumble.com/v7kst1s-linux-file-permissions-management-and-access-control-cli-and-gui.html)  
 **Environment:** Ubuntu 24.04 · Bash · GNU coreutils · GNOME Files  
