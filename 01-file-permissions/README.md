@@ -18,7 +18,7 @@ Create, inspect, and modify Linux file permissions using both symbolic and absol
 - Verifying with `ls -l`
 - Why a newly created file starts at `664` under the default `umask 0002`
 
-## Walkthrough — CLI
+## Walkthrough - CLI
 
 ### 1. Create the file (initial mode 664)
 
@@ -85,7 +85,7 @@ Observed `ls -l` states include:
 -rwxrwxrwx 1 justice justice 65 Dec 29 20:15 schools   # 777
 ```
 
-## Walkthrough — GUI (GNOME Files)
+## Walkthrough - GUI (GNOME Files)
 
 - Opened `/home/justice/Documents` in **Files** and confirmed `schools` (Plain text document, 65 bytes) was present.
 - Opened `schools` in the text editor to verify contents: `Lund University`, `Central Washington University`, `Highline College`.
