@@ -131,8 +131,35 @@ Observed `ls -l` states include:
 
 ## Screenshots
 
-- `screenshots/cli-permissions.png` — terminal: `ls -l` across symbolic and octal steps
-- `screenshots/gui-permissions.png` — GNOME Files: Properties / Set Custom Permissions and Executable as Program
+### CLI — symbolic mode
+![CLI symbolic permissions](screenshots/1.cli-symbolic.png)
+
+### CLI — symbolic to octal
+![CLI symbolic to octal](screenshots/2.cli-symbolic-octal.png)
+
+### CLI — absolute (octal) mode
+![CLI octal permissions](screenshots/3.cli-absolute.png)
+
+### GUI — schools file in Documents
+![GUI schools file](screenshots/4.gui-schools-file.png)
+
+### GUI — schools file detail
+![GUI schools detail](screenshots/5.gui-schools-detail.png)
+
+### GUI — schools properties
+![GUI schools properties](screenshots/6.gui-schools-properties.png)
+
+### GUI — other users read/write
+![GUI other users rw](screenshots/7.gui-others-rw.png)
+
+### GUI — group/other no permission
+![GUI group and others no permission](screenshots/8.gui-group-others-nopermission.png)
+
+### GUI — full permission
+![GUI full permission](screenshots/9.gui-full-permission.png)
+
+### GUI — full permission check
+![GUI full permission check](screenshots/10.gui-full-permission-check.png)
 
 ## Notes and takeaways
 
