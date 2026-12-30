@@ -6,7 +6,7 @@
 
 ## Objective
 
-Create, inspect, and modify Linux file permissions using both symbolic and absolute (octal) modes — first from the command line, then from the GNOME graphical file manager — and confirm both interfaces change the same underlying POSIX permission bits.
+Create, inspect, and modify Linux file permissions using both symbolic and absolute (octal) modes - first from the command line, then from the GNOME graphical file manager - and confirm both interfaces change the same underlying POSIX permission bits.
 
 ## Topics covered
 
